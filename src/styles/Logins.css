@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Full Page */
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background-color: #dfe7f1;
+
+  padding: 20px;
+}
+
+/* Card */
+.login-card {
+  width: 400px;
+
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.login-title {
+  text-align: center;
+
+  font-size: 42px;
+
+  font-weight: bold;
+
+  margin-bottom: 30px;
+
+  color: #1f2937;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+
+  flex-direction: column;
+}
+
+/* Group */
+.login-group {
+  margin-bottom: 22px;
+}
+
+/* Label */
+.login-label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  color: #374151;
+}
+
+/* Input Box */
+.login-input-box {
+  position: relative;
+}
+
+/* Icon */
+.login-icon {
+  position: absolute;
+
+  top: 50%;
+
+  left: 15px;
+
+  transform: translateY(-50%);
+
+  color: #6b7280;
+
+  font-size: 15px;
+}
+
+/* Input */
+.login-input {
+  width: 100%;
+
+  padding: 14px 14px 14px 45px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+/* Focus */
+.login-input:focus {
+  border-color: #ff7a59;
+
+  box-shadow: 0 0 5px rgba(255, 122, 89, 0.4);
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #ff7a59, #ff9b71);
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Hover */
+.login-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px rgba(255, 122, 89, 0.4);
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 20px;
+
+  text-align: center;
+}
+
+/* Link */
+.login-link {
+  text-decoration: none;
+
+  color: #ff7a59;
+
+  font-weight: bold;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.login-error {
+  color: red;
+
+  text-align: center;
+
+  margin-bottom: 15px;
+
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .login-card {
+    width: 100%;
+
+    padding: 25px;
+  }
+
+  .login-title {
+    font-size: 34px;
+  }
+}
+
+.new-User {
+  color: black;
+}

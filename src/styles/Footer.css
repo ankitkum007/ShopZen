@@ -1,0 +1,138 @@
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer {
+  background-color: #1f1f1f;
+  color: white;
+
+  padding-top: 40px;
+  margin-top: auto;
+}
+
+
+/* =========================
+   FOOTER CONTENT
+========================= */
+
+.footer-content {
+  max-width: 1200px;
+
+  margin: auto;
+  padding: 0 30px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 40px;
+}
+
+
+/* =========================
+   FOOTER LEFT SECTION
+========================= */
+
+.footer-left h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+
+  color: #12a8e0;
+}
+
+.footer-left p {
+  font-size: 15px;
+  color:black;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   FOOTER LINKS
+========================= */
+
+.footer-link {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link a {
+  text-decoration: none;
+
+  color: black;
+  font-size: 15px;
+
+  transition: all 0.3s ease;
+}
+
+.footer-link a:hover {
+  color: #12a8e0;
+  transform: translateX(4px);
+}
+
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bootom {
+  border-top: 1px solid #3b3b3b;
+  border-radius: 30px;
+
+  text-align: center;
+
+  padding: 18px 10px;
+
+  background-color: #181818;
+  
+}
+
+.footer-bootom p {
+  margin: 0;
+
+  font-size: 14px;
+  color: #cfcfcf;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .footer-link {
+    align-items: center;
+  }
+
+  .footer-left h3 {
+    font-size: 24px;
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+
+  .footer {
+    padding-top: 30px;
+  }
+
+  .footer-content {
+    padding: 0 20px 25px;
+  }
+
+  .footer-left p,
+  .footer-link a,
+  .footer-bootom p {
+    font-size: 13px;
+  }
+}

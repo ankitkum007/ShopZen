@@ -1,0 +1,117 @@
+/* =========================
+   CUSTOMER HOME PAGE
+========================= */
+
+.customer-homepage {
+  min-height: 100vh;
+  background-color: #dfe5ee;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================
+   NAVIGATION SECTION
+========================= */
+
+.navigation {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   MAIN CONTENT AREA
+========================= */
+
+.main-contain {
+  flex: 1;
+
+  padding: 35px 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+/* =========================
+   PRODUCT WRAPPER
+========================= */
+
+.product-wrapper {
+  width: 100%;
+  max-width: 1400px;
+}
+
+
+/* =========================
+   LOADING TEXT
+========================= */
+
+.loading-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #444;
+}
+
+
+/* =========================
+   EMPTY PRODUCT MESSAGE
+========================= */
+
+.empty-product-message {
+  text-align: center;
+
+  font-size: 22px;
+  font-weight: 600;
+
+  color: #666;
+
+  margin-top: 80px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 1024px) {
+
+  .main-contain {
+    padding: 25px 20px;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .main-contain {
+    padding: 20px 15px;
+  }
+
+  .empty-product-message {
+    font-size: 18px;
+  }
+}
+
+
+@media screen and (max-width: 480px) {
+
+  .main-contain {
+    padding: 15px 10px;
+  }
+
+  .loading-text {
+    font-size: 18px;
+  }
+
+  .empty-product-message {
+    font-size: 16px;
+  }
+}
